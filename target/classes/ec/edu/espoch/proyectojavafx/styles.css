@@ -1,0 +1,102 @@
+
+.root{
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f1f5f9; 
+}
+
+.label{
+    -fx-text-fill: #1f2933;
+}
+
+#lblTitulo{
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.button{
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+
+#btnGuardar{
+    -fx-background-color: #22c55e; 
+}
+
+#btnNuevo{
+    -fx-background-color: #3b82f6; 
+}
+
+#btnEditar{
+    -fx-background-color: #f59e0b; 
+}
+
+#btnEliminar{
+    -fx-background-color: #ef4444; 
+}
+
+#btnLimpiar{
+    -fx-background-color: #64748b;
+}
+
+.text-field,
+.combo-box,
+.date-picker{
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+
+.grid-pane{
+    -fx-background-color: #ffffff;
+    -fx-padding: 15;
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+
+.table-view{
+    -fx-background-color: white;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+
+.table-view .column-header-background{
+    -fx-background-color: #e0e7ff; 
+}
+
+.table-view .column-header .label{
+    -fx-text-fill: #1e3a8a;
+    -fx-font-weight: bold;
+}
+
+
+.table-row-cell{
+    -fx-background-color: white;
+}
+
+.table-row-cell:odd{
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:selected{
+    -fx-background-color: #c7d2fe;
+}
+
+.table-view .table-cell{
+    -fx-padding: 8;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell:hover{
+    -fx-background-color: inherit;
+}
